@@ -84,7 +84,7 @@ export function buildMission(m: Mission, index: number, total: number): HTMLElem
 function buildMedia(m: Media): HTMLElement {
   const img = h("img", { src: m.src, alt: m.alt, loading: "lazy", decoding: "async" });
   const frame = h("button", { class: `media__frame media__frame--${m.kind ?? "photo"}`, type: "button", "data-full": m.href ?? m.src, "aria-label": `Enlarge: ${m.alt}` }, img);
-  return h("figure", { class: "media__item" }, frame, m.caption ? h("figcaption", {}, m.caption) : null);
+  return h("figure", { class: `media__item media__item--${m.kind ?? "photo"}` }, frame, m.caption ? h("figcaption", {}, m.caption) : null);
 }
 
 export function buildDebrief(): HTMLElement {
