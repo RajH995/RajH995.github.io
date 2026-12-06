@@ -36,7 +36,7 @@ describe("site content", () => {
   });
 
   it("only references images and files that exist", () => {
-    const files = [PROFILE.resume, PROFILE.headshot, ...MISSIONS.flatMap((m) => (m.media ?? []).map((x) => x.src))];
+    const files = [PROFILE.resume, PROFILE.headshot, PROFILE.offDuty.src, ...MISSIONS.flatMap((m) => (m.media ?? []).map((x) => x.src))];
     for (const f of files) expect(existsSync(join(publicDir, f)), f).toBe(true);
   });
 

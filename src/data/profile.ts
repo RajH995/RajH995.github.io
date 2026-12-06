@@ -14,6 +14,11 @@ export const PROFILE = {
   githubHandle: "RajH995",
   resume: "/resume/Rajeev_Hotlani_Resume.pdf",
   headshot: "/img/headshot.jpg",
+  offDuty: {
+    src: "/img/race.jpg",
+    alt: "Rajeev running a trail race, bib 3264",
+    caption: "Off-nominal hours · race day",
+  },
   tagline:
     "I build software for things that fly: flight software, avionics, and AI tools for engineers. Incoming SpaceX Starlink software intern.",
 } as const;

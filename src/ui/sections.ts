@@ -111,7 +111,7 @@ export function buildDebrief(): HTMLElement {
         h(
           "aside",
           { class: "debrief__contact" },
-          h("figure", { class: "debrief__photo" }, h("img", { src: "/img/yosemite.jpg", alt: "Rajeev at the base of a waterfall in Yosemite", loading: "lazy" }), h("figcaption", {}, "Off-nominal hours · Yosemite")),
+          h("figure", { class: "debrief__photo" }, h("img", { src: p.offDuty.src, alt: p.offDuty.alt, loading: "lazy" }), h("figcaption", {}, p.offDuty.caption)),
           h("h3", {}, "Open a channel"),
           h("p", {}, `${p.school} · ${p.majors.join(", ")} · Class of ${p.gradYear}`),
           h(
