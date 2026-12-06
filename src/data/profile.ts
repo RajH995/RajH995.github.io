@@ -13,7 +13,7 @@ export const PROFILE = {
   github: "https://github.com/RajH995",
   githubHandle: "RajH995",
   resume: "/resume/Rajeev_Hotlani_Resume.pdf",
-  headshot: "/img/headshot.jpg",
+  headshot: "/img/crew-portrait.jpg",
   offDuty: {
     src: "/img/race.jpg",
     alt: "Rajeev running a trail race, bib 3264",
