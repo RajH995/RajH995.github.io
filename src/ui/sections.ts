@@ -27,7 +27,7 @@ export function buildHero(): HTMLElement {
       h(
         "figure",
         { class: "hero__photo" },
-        h("img", { src: p.headshot, alt: `Portrait of ${p.name}`, width: 720, height: 900, loading: "eager" }),
+        h("img", { src: p.headshot, alt: `Portrait of ${p.name}`, width: 800, height: 1000, loading: "eager" }),
         h("figcaption", {}, h("span", {}, "Crew"), h("b", {}, p.name)),
       ),
     ),

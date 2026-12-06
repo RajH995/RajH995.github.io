@@ -13,8 +13,8 @@ export interface Media {
   src: string;
   alt: string;
   caption?: string;
-  /** "photo" keeps colours; "portrait" sits beside its caption; "schematic" is inverted to sit on the dark card. */
-  kind?: "photo" | "portrait" | "screen" | "schematic";
+  /** "photo" keeps colours; "schematic" is inverted to sit on the dark card. */
+  kind?: "photo" | "screen" | "schematic";
   href?: string;
 }
 
@@ -66,10 +66,10 @@ export const MISSIONS: Mission[] = [
     tags: ["EECS", "Aerospace", "Business"],
     media: [
       {
-        src: "/img/portrait.jpg",
-        alt: "Portrait of Rajeev Hotlani in a navy suit and blue tie",
-        caption: "Crew photo, pre-flight",
-        kind: "portrait",
+        src: "/img/apollo.jpg",
+        alt: "Rajeev as a kid pointing at the Moon on a Destination Moon Apollo 11 exhibit wall",
+        caption: "Where the trajectory started: a Destination Moon exhibit",
+        kind: "photo",
       },
     ],
   },

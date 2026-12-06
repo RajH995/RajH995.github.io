@@ -438,28 +438,6 @@ body.no-canvas {
   mix-blend-mode: screen;
 }
 
-.media__item--portrait {
-  display: grid;
-  grid-template-columns: 136px 1fr;
-  align-items: end;
-  gap: 14px;
-}
-
-.media__item--portrait .media__frame img {
-  height: auto;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  object-position: 50% 15%;
-}
-
-.media__item.media__item--portrait figcaption {
-  margin: 0 0 4px;
-  font-size: 11px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--accent-2);
-}
-
 .media__item figcaption {
   margin-top: 5px;
   font-family: var(--mono);
